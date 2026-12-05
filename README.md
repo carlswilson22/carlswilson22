@@ -18,6 +18,22 @@ By combining solid web fundamentals (**HTML5, CSS3, JavaScript, MySQL**) with co
 
 ---
 
+## 🚀 Featured Projects
+
+- **[Automatch](https://carlswilson22.github.io/Automatch/)** — Automotive dealership platform built to showcase vehicle inventory, highlight key specs, and streamline customer inquiries.
+  <br>
+  <a href="https://carlswilson22.github.io/Automatch/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-Automatch-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Automatch Live Demo" />
+  </a>
+
+- **[Sites Modelo](https://carlswilson22.github.io/Sites-modelo/)** — Showcase of responsive, high-converting commercial website templates tailored for businesses across multiple industries.
+  <br>
+  <a href="https://carlswilson22.github.io/Sites-modelo/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-Sites_Modelo-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Sites Modelo Live Demo" />
+  </a>
+
+---
+
 ## 🌐 Where to Find Me
 
 <p align="left">
@@ -36,25 +52,8 @@ By combining solid web fundamentals (**HTML5, CSS3, JavaScript, MySQL**) with co
 
 ---
 
-## 🛠️ Tech Stack & Workflow
+## ⚙️ DevOps, AI & Project Management
 
-### 🎨 Frontend & Web
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-### 🗄️ Backend & Database
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Systems_Development-1E293B?style=for-the-badge&logo=codeforces&logoColor=38BDF8" alt="Systems Development" />
-</p>
-
-### ⚙️ DevOps, AI & Project Management
 <p align="left">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   &nbsp;
